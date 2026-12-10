@@ -348,7 +348,7 @@ export default function App() {
               </span>
             </div>
             <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">
-              지구는 지금 어디서 흔들릴까?
+              나는 지진의 왕이다
             </h1>
           </div>
 
